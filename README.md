@@ -4,6 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=873FF7&width=435&lines=%F0%9F%92%96+Oiii%2C+tudo+b%C3%A3o%3F;Me+chamo+Bruna+Marcelle)](https://git.io/typing-svg)
 
 Sou formada em ciência da computação pela faculdade <img width="10" height="10" src="https://theme.zdassets.com/theme_assets/147534/cf3e550bb9f168d26d91ee0ed5dc8e11e62dc74d.png"/> em novembro de 2025
+
 Iniciado a pós graduação em desenvolvimento full stack pela mesma faculdade no ano 2026
 
 ### GitStatus
