@@ -25,7 +25,11 @@
 
 ### 📊 GitStatus
 
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=BrubsMarcelle&theme=tokyo-night&hide_border=true&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%A3o" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrubsMarcelle/BrubsMarcelle/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrubsMarcelle/BrubsMarcelle/output/github-snake.svg" />
+  <img alt="Gráfico de contribuição" src="https://raw.githubusercontent.com/BrubsMarcelle/BrubsMarcelle/output/github-snake.svg" />
+</picture>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=BrubsMarcelle&theme=tokyonight&hide_border=true&locale=pt_BR&mode=weekly)](https://git.io/streak-stats)
 
